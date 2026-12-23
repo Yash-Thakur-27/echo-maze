@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Echo Maze</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Echo Maze: a dark sonar maze game with 27 levels. Ping to see, but monsters hear you.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Echo Maze: a sonar maze game">
+<meta property="og:description" content="27 levels in the dark. Ping to see, but monsters hear you.">
+<meta property="og:image" content="https://YOUR-APP.vercel.app/preview.png">
+<meta property="og:url" content="https://YOUR-APP.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="hud">
+  <span>Level <b id="lv">1/27</b></span><span>Shards <b id="sh">-</b></span>
+  <span>Pings <b id="pc">0</b></span><span>Lives <b id="lf">3</b></span><span>Time <b id="tm">0.0</b></span>
+  <button class="hb" id="lvbtn">Levels</button><button class="hb" id="snd">Sound: On</button>
+</div>
+<div id="stage"><canvas id="c"></canvas></div>
+<div id="ctl">
+  <div class="pad"><button data-d="0">&uarr;</button><button data-d="3">&larr;</button><button data-d="2">&darr;</button><button data-d="1">&rarr;</button></div>
+  <button id="ping">Ping</button>
+</div>
+<div id="toast"></div>
+<div id="msg">
+  <h1 id="mh">Echo Maze</h1><p id="mt"></p><small id="ms"></small>
+  <button id="go">Start</button><button id="go2" class="hide">New game</button><button id="go3" class="hide">Select level</button>
+</div>
+<div id="sel" class="hide"><h2>Select level</h2><div id="grid"></div><button id="selclose">Close</button></div>
+<script src="js/levels.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
