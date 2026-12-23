@@ -2,7 +2,7 @@
 
 A dark sonar maze game with 27 levels, built with plain HTML, CSS and JavaScript. No frameworks, no build step.
 
-**Play:** https://YOUR-APP.vercel.app
+**Play:** https://echo-maze-five.vercel.app
 
 ## How it plays
 - The maze is invisible. Press Space (or tap Ping) to send sound through the corridors and reveal walls for a moment.
